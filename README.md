@@ -6,7 +6,7 @@
 
 导入 Word 合同，对照版本核查付款、验收和续约条款。AI 起草替代措辞，审批人查看依据，导出带修订标记的副本。
 
-[Website](https://contract.lumoai.work/en) · [中文官网](https://contract.lumoai.work/zh) · [Releases](https://github.com/0xfnzero/Lumo-Contract/releases) · [Telegram](https://t.me/open_fnzero) · [Discord](https://discord.gg/jgQagg72ws)
+[Website](https://contract.lumoai.work/en) · [中文官网](https://contract.lumoai.work/zh) · [Releases](https://github.com/0xfnzero/Lumo-Business/releases) · [Telegram](https://t.me/open_fnzero) · [Discord](https://discord.gg/jgQagg72ws)
 
 </div>
 
@@ -20,6 +20,12 @@
 - **Approval and reply** — Record evidence and decisions, then prepare a change summary for the counterparty to review.
 
 ## Desktop downloads
+
+This workflow is included in Lumo Business. [**Lumo Business · v0.1.0-beta.1 · Mac Apple Silicon · 657 MB**](https://github.com/0xfnzero/Lumo-Business/releases/download/v0.1.0-beta.1/Lumo-Business-v0.1.0-beta.1-mac-arm64.zip)
+
+Preview build, ad-hoc signed and not notarized by Apple. macOS may block installation.
+
+SHA-256 · `f2a14a123bb10ae0cef3af6d5133f0a3c4331343a9666cf758908d32fca4fdd1`
 
 Check the [download section](https://contract.lumoai.work/en#download) for available builds and platform support. Only use the named installer assets in an official release. GitHub’s automatic ZIP and TAR archives contain documentation only.
 
@@ -35,6 +41,10 @@ Open the app and authorize it in the system browser at [Lumo Account](https://au
 - **审批与沟通** — 记录核验依据与审批意见，生成给对方的修订说明草稿，供团队确认后发送。
 
 ## 下载与登录
+
+本功能已整合进 Lumo Business。[**Lumo Business · v0.1.0-beta.1 · Mac Apple Silicon · 657 MB**](https://github.com/0xfnzero/Lumo-Business/releases/download/v0.1.0-beta.1/Lumo-Business-v0.1.0-beta.1-mac-arm64.zip)
+
+下载后解压并拖入「应用程序」。测试包采用临时签名，未经 Apple 公证，macOS 可能阻止打开。
 
 请在[桌面下载区](https://contract.lumoai.work/zh#download)查看可用版本与系统要求。安装时请选择发布页中明确标注平台的安装包。GitHub 自动生成的 ZIP 和 TAR 归档只包含说明文档。
 
